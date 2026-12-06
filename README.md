@@ -6,6 +6,10 @@ There are two versions of this doc with identical content:
 * pdf [for screen](https://github.com/testitquickly/Software-Testing-Glossary/raw/master/Software%20Testing%20Glossary%20(Alexei%20Lupan).pdf) / [bit.ly/2SNogHg](http://bit.ly/2SNogHg)
 * pdf [for print](https://github.com/testitquickly/Software-Testing-Glossary/raw/print_version/Software%20Testing%20Glossary%20(Alexei%20Lupan).pdf) / [bit.ly/3bA88S0](http://bit.ly/3bA88S0)
 
+## Actual status
+
+Full revision mode. v2.0 will be published when it will be ready. Cannot use AI for this type of work.
+
 ## Abstract
 This is not an another ’_Full glossary of terms used in Software Testing_’. I just had to notice my own definition dictionary of some terms, so I did it.
 
